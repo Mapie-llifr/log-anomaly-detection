@@ -1,0 +1,11 @@
+anomaly_env/
+__pycache__/
+*.pyc
+.git/
+.env
+data/raw/
+notebooks/
+terraform/
+k8s/
+*.md
+.dockerignore

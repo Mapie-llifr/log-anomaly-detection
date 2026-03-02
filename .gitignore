@@ -1,0 +1,8 @@
+anomaly_env/
+__pycache__/
+*.pyc
+.env
+data/
+models/
+.DS_Store
+*.egg-info/
