@@ -102,7 +102,7 @@ resource "kubernetes_deployment" "api" {
         volume {
           name = "duckdb-data"
           host_path {
-            path = "/data/processed"
+            path = "/data/anomaly/processed"
             type = "Directory"
           }
         }
